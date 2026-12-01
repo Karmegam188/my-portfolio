@@ -1,0 +1,527 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+body {
+  background-color: #0f172a;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  width: 100%;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background-color: #111827;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 35px;
+}
+
+.navbar a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #38bdf8;
+}
+
+
+.maincontent {
+  width: 55%;
+  padding: 100px 0 50px 8%;
+}
+
+.maincontent h1 {
+  font-size: 48px;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+.maincontent h2 {
+  font-size: 26px;
+  color: #38bdf8;
+  margin-bottom: 25px;
+}
+
+.maincontent p {
+  color: #cbd5e1;
+  font-size: 17px;
+  line-height: 1.8;
+  max-width: 650px;
+}
+
+
+.imgage {
+  position: absolute;
+  top: 50%;
+  right: 10%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.imgage img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  object-position: center 
+  0%;
+  border-radius: 50%;
+  border: 5px solid #38bdf8;
+  box-shadow: 0 0 30px rgba(56, 189, 248, 0.3);
+}
+
+
+.btn {
+  padding-left: 8%;
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.btn button {
+  padding: 13px 28px;
+  border: 2px solid #38bdf8;
+  border-radius: 8px;
+  background-color: #38bdf8;
+  color: #0f172a;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn button:hover {
+  background-color: transparent;
+  color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+
+@media (max-width: 768px) {
+  .navbar {
+    justify-content: center;
+    padding: 20px 10px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+  }
+
+  .maincontent {
+    width: 100%;
+    padding: 60px 8% 20px;
+    text-align: center;
+  }
+
+  .maincontent h1 {
+    font-size: 34px;
+  }
+
+  .maincontent h2 {
+    font-size: 22px;
+  }
+
+   .imgage {
+    position: static;
+    transform: none;
+    display: flex;
+    justify-content: center;
+    margin: 30px 10;
+  }
+
+  .imgage img {
+    width: 220px;
+    height: 220px;
+    object-position: center 0%;
+  }
+
+  .btn {
+    justify-content: center;
+    padding: 0 8%;
+    margin-bottom: 40px;
+  }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Skill {
+    min-height: 100vh;
+    padding: 30px 8% 60px;
+    background: #0f172a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+.abstract {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.abstract h1 {
+    color: #38bdf8;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.abstract h3 {
+    max-width: 850px;
+    margin: auto;
+    color: #cbd5e1;
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+/* Skill card layout */
+.Frontend,
+.Backend,
+.Db,
+.libraries,
+.Tools {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    transition: 0.3s ease;
+}
+
+.Frontend:hover,
+.Backend:hover,
+.Db:hover,
+.libraries:hover,
+.Tools:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 25px rgba(56, 189, 248, 0.15);
+}
+
+/* Grid layout */
+.Skill {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.navbar,
+.abstract {
+    grid-column: 1 / -1;
+}
+
+/* Card headings */
+.Frontend h1,
+.Backend h1,
+.Db h1,
+.libraries h1,
+.Tools h1 {
+    color: #38bdf8;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+/* Individual skill badges */
+.Frontend h3,
+.Backend h3,
+.Db h3,
+.libraries h3,
+.Tools h3 {
+    display: inline-block;
+    background: #334155;
+    color: #e2e8f0;
+    font-size: 15px;
+    font-weight: normal;
+    padding: 10px 16px;
+    margin: 6px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.Frontend h3:hover,
+.Backend h3:hover,
+.Db h3:hover,
+.libraries h3:hover,
+.Tools h3:hover {
+    background: #38bdf8;
+    color: #0f172a;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .Skill {
+        grid-template-columns: 1fr;
+        padding: 20px 5% 40px;
+    }
+    .abstract h1 {
+        font-size: 30px;
+    }
+
+    .abstract h3 {
+        font-size: 15px;
+    }
+
+    .Frontend,
+    .Backend,
+    .Db,
+    .libraries,
+    .Tools {
+        padding: 22px;
+    }
+}
+
+/* General Project Page */
+.Projects {
+    min-height: 100vh;
+    padding: 60px 8%;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+/* Project Cards */
+.project1,
+.project2,
+.project3 {
+    background-color: #1e293b;
+    padding: 35px;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+/* Third card alignment */
+.project3 {
+    grid-column: 1 / -1;
+}
+
+/* Hover Effect */
+.project1:hover,
+.project2:hover,
+.project3:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 10px 30px rgba(56, 189, 248, 0.15);
+}
+
+/* Project Titles */
+.project1 h1,
+.project2 h1,
+.project3 h1 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+/* Project Description */
+.project1 p,
+.project2 p,
+.project3 p {
+    color: #cbd5e1;
+    font-size: 16px;
+    line-height: 2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .Projects {
+        grid-template-columns: 1fr;
+        padding: 40px 5%;
+    }
+
+    .project3 {
+        grid-column: auto;
+    }
+
+    .project1,
+    .project2,
+    .project3 {
+        padding: 25px;
+    }
+
+    .project1 h1,
+    .project2 h1,
+    .project3 h1 {
+        font-size: 21px;
+    }
+
+    .project1 p,
+    .project2 p,
+    .project3 p {
+        font-size: 14px;
+    }
+}
+
+/* Overall Contact Page */
+.overall {
+    min-height: 100vh;
+    padding: 50px 8%;
+    background-color: #0f172a;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading Section */
+.head {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.head h1 {
+    color: #38bdf8;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.head h3 {
+    color: #cbd5e1;
+    font-size: 17px;
+    font-weight: normal;
+    line-height: 1.8;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Work Together Section */
+.body {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.body h2 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.body h3 {
+    color: #cbd5e1;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+.body:hover {
+    border-color: #38bdf8;
+    transform: translateY(-5px);
+}
+
+/* Contact Information */
+.contact {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    transition: 0.3s;
+}
+
+.contact h2 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin-bottom: 25px;
+}
+
+.contact h3 {
+    color: #cbd5e1;
+    font-size: 17px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+/* Contact Links */
+.contact a {
+    color: #38bdf8;
+    text-decoration: none;
+    margin-left: 8px;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* Message Section */
+.end {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.end h2 {
+    color: #38bdf8;
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.end h3 {
+    color: #cbd5e1;
+    font-size: 16px;
+    font-weight: normal;
+    line-height: 1.8;
+}
+
+.end:hover {
+    border-color: #38bdf8;
+    transform: translateY(-5px);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .overall {
+        padding: 35px 5%;
+    }
+
+    .head h1 {
+        font-size: 32px;
+    }
+
+    .head h3 {
+        font-size: 15px;
+    }
+
+    .body,
+    .contact,
+    .end {
+        padding: 22px;
+    }
+
+    .body h2,
+    .contact h2,
+    .end h2 {
+        font-size: 21px;
+    }
+
+    .body h3,
+    .contact h3,
+    .end h3 {
+        font-size: 14px;
+    }
+}
